@@ -60,7 +60,7 @@ Building smart manufacturing solutions by integrating PLCs, HMIs, IoT devices, i
 
 * Modbus RTU
 * Modbus TCP/IP
-* OPC
+* OPC UA
 * MQTT
 * REST API
 
@@ -72,7 +72,6 @@ Building smart manufacturing solutions by integrating PLCs, HMIs, IoT devices, i
 
 * Grafana
 * ThingsBoard
-* SmartICS
 * Node-RED
 * Machine Monitoring
 * Data Acquisition
